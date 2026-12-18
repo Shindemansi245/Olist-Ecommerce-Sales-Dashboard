@@ -12,11 +12,11 @@ To evaluate revenue growth, top-performing product categories, regional order co
 ---
 
 ## Key Metrics (2016–2018)
-* **Total Orders:** 96,470
-* **Total Revenue:** R$ 15.42M
-* **Average Order Value (AOV):** R$ 159.83
-* **On-Time Delivery Rate:** 91.89%
-* **Average Review Score:** 4.16 / 5
+- **Total Orders:** 96,470
+- **Total Revenue:** R$ 15.42M
+- **Average Order Value (AOV):** R$ 159.83
+- **On-Time Delivery Rate:** 91.89%
+- **Average Review Score:** 4.16 / 5
 
 ---
 
@@ -29,12 +29,14 @@ To evaluate revenue growth, top-performing product categories, regional order co
 ---
 
 ## Tools & Techniques Used
-* **Data Cleaning & Preparation:** Python (Pandas) / Excel
-* **Data Modeling & Analysis:** Excel Pivot Tables, Dynamic KPI Formulas (`COUNTA`, `COUNTIF`, custom number formatting)
-* **Interactive Visualization:** Excel PivotCharts, Timeline Slicer (`order_purchase_timestamp`), and multi-chart Slicers (`delivery_status`, `customer_state`)
+- **Data Cleaning & Preparation:** Python (Pandas in Google Colab) & Microsoft Excel
+- **Data Modeling & Analysis:** Excel Pivot Tables, Dynamic KPI Formulas (`COUNTA`, `COUNTIF`, custom number formatting)
+- **Interactive Visualization:** Excel PivotCharts, Timeline Slicer (`order_purchase_timestamp`), and multi-chart Slicers (`delivery_status`, `customer_state`)
 
 ---
 
 ## Repository Structure
-* `Olist_Executive_Dashboard.xlsx` — Complete interactive Excel workbook (`Data`, `Pivots`, `Sheet3`, and `Dashboard` tabs)
-* `images/dashboard_preview.png` — High-resolution dashboard snapshot
+- `Olist_Executive_Dashboard.xlsb` — Complete interactive Excel binary workbook (`Data`, `Pivots`, `Sheet3`, and `Dashboard` tabs)
+- `Olist_Ecommerce_Sales_Analysis.ipynb` — Python (Pandas) notebook for data cleaning, merging, and exploratory analysis
+- `dashboard_preview.png` — High-resolution dashboard snapshot
+```[cite: 22]
